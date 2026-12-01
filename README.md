@@ -45,7 +45,7 @@ Web uygulama güvenliği, Linux ve ağ tarafıyla ilgileniyorum. Tekrar eden iş
 
 | Proje | Açıklama | |
 |---|---|---|
-| [**ctf-toolkit**](https://github.com/ffurares/ctf-toolkit) | Kali Linux için menü tabanlı CTF ve pentest otomasyon aracı. Nmap, Gobuster, Hydra, msfvenom ve Metasploit'i tek arayüzde toplar. [Video](https://www.youtube.com/watch?v=nd-b_aZUGv4) | ![](https://img.shields.io/github/stars/ffurares/ctf-toolkit?style=flat-square&logo=github&color=1e3a8a&labelColor=0d1117) |
+| [**ctf-toolkit**](https://github.com/ffurares/ctf-toolkit) | Kali Linux için menü tabanlı CTF ve pentest otomasyon aracı. Nmap, Gobuster, Hydra, msfvenom ve Metasploit'i tek arayüzde toplar. [Video Anlatım](https://www.youtube.com/watch?v=nd-b_aZUGv4) | ![](https://img.shields.io/github/stars/ffurares/ctf-toolkit?style=flat-square&logo=github&color=1e3a8a&labelColor=0d1117) |
 | [**python-backdoor**](https://github.com/ffurares/python-backdoor) | YouTube kanalımda yazdığım Python dosyasının kaynak kodları. | ![](https://img.shields.io/github/stars/ffurares/python-backdoor?style=flat-square&logo=github&color=1e3a8a&labelColor=0d1117) |
 | [**offsec-python**](https://github.com/ffurares/offsec-python) | Eğitim ve lab ortamları için Python güvenlik scriptleri arşivi. | ![](https://img.shields.io/github/stars/ffurares/offsec-python?style=flat-square&logo=github&color=1e3a8a&labelColor=0d1117) |
 
