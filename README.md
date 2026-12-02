@@ -16,7 +16,7 @@
 
 ## Hakkımda
 
-19 yaşındayım ve 16 yaşımdan beri yazılım ile siber güvenlik üzerine çalışıyorum. Bu işe bilgisayarım bile yokken başladım: tabletime klavye ve fare bağlayıp Termux üzerinden Python öğrenmeye çalışıyordum.
+Merhaba ben Sefa Toptancı, 16 yaşımdan beri yazılım ile siber güvenlik üzerine çalışıyorum. Bu işe bilgisayarım bile yokken başladım: tabletime klavye ve fare bağlayıp Termux üzerinden Python öğrenmeye çalışıyordum.
 
 Web uygulama güvenliği, Linux ve ağ tarafıyla ilgileniyorum. Tekrar eden işleri Python ve Bash ile otomatikleştiren kendi CLI araçlarımı yazıyor, testlerimi Kali Linux ve Ubuntu sanal makinelerinde yapıyor, öğrendiklerimi YouTube'da paylaşıyorum.
 
