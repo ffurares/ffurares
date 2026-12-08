@@ -16,9 +16,9 @@
 
 ## Hakkımda
 
-Merhaba ben Sefa Toptancı, 16 yaşımdan beri yazılım ile siber güvenlik üzerine çalışıyorum. Bu işe bilgisayarım bile yokken başladım: tabletime klavye ve fare bağlayıp Termux üzerinden Python öğrenmeye çalışıyordum.
+16 yaşımdan bu yana yazılım geliştirme ve siber güvenlik alanlarında kendimi geliştiriyor, teknik bilgi ve becerilerimi gerçek dünya problemlerine yönelik projelere dönüştürüyorum. Temel motivasyonum; öğrenmek, üretmek, kendi güvenlik araçlarımı geliştirmek ve edindiğim bilgileri daha geniş bir toplulukla paylaşmak.
 
-Web uygulama güvenliği, Linux ve ağ tarafıyla ilgileniyorum. Tekrar eden işleri Python ve Bash ile otomatikleştiren kendi CLI araçlarımı yazıyor, testlerimi Kali Linux ve Ubuntu sanal makinelerinde yapıyor, öğrendiklerimi YouTube'da paylaşıyorum.
+Çalışmalarım ağırlıklı olarak Offensive Security alanına odaklanıyor. Etik hacking ve sızma testi metodolojileri üzerine yoğunlaşırken başlıca ilgi alanlarım arasında web uygulama güvenliği, Linux sistemleri ve ağ güvenliği yer alıyor. Pratik yetkinliklerimi TryHackMe, Hack The Box ve VulnHub gibi platformlardaki laboratuvar ortamları ve CTF senaryolarıyla geliştiriyorum.
 
 ## Kullandığım Teknolojiler
 
