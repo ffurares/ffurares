@@ -16,9 +16,9 @@
 
 ## Hakkımda
 
-16 yaşımdan bu yana yazılım geliştirme ve siber güvenlik alanlarında kendimi geliştiriyor, teknik bilgi ve becerilerimi gerçek dünya problemlerine yönelik projelere dönüştürüyorum. Temel motivasyonum; öğrenmek, üretmek, kendi güvenlik araçlarımı geliştirmek ve edindiğim bilgileri daha geniş bir toplulukla paylaşmak.
-
-Çalışmalarım ağırlıklı olarak Offensive Security alanına odaklanıyor. Etik hacking ve sızma testi metodolojileri üzerine yoğunlaşırken başlıca ilgi alanlarım arasında web uygulama güvenliği, Linux sistemleri ve ağ güvenliği yer alıyor. Pratik yetkinliklerimi TryHackMe, Hack The Box ve VulnHub gibi platformlardaki laboratuvar ortamları ve CTF senaryolarıyla geliştiriyorum.
+Offensive Security alanında uzmanlaşmış bir Red Team Pentester ve yazılım geliştiriciyim. 16 yaşımdan bu yana yazılım geliştirme ve siber güvenlik alanlarında üretiyor, teknik birikimimi gerçek dünya problemlerine yönelik güvenlik araçlarına ve projelere dönüştürüyorum.
+Temel uzmanlık alanlarım sızma testi, Red Team operasyonları ve ağ güvenliği. Keşiften sömürüye ve yetki yükseltmeye kadar uçtan uca saldırı senaryolarında deneyimliyim. TryHackMe, Hack The Box ve VulnHub'daki CTF ve laboratuvar senaryolarında ve kendi lab ortamımda bu deneyimi sürekli sahada tutuyorum.
+YouTube kanalımda teknoloji ve siber güvenlik üzerine belgesel ve teknik içerikler üretiyorum. Amacım karmaşık konuları anlaşılır hâle getirerek daha fazla insanın bu alanları keşfetmesine katkıda bulunmak.
 
 ## Kullandığım Teknolojiler
 
